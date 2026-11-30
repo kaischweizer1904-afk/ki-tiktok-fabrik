@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Die KI-TikTok-Fabrik: So baust du mit Claude einen TikTok-Account auf – komplette Videos aus Code, ohne Kamera und ohne Vorkenntnisse. PDF-Anleitung mit 21 Seiten.">
+<meta property="og:title" content="Die KI-TikTok-Fabrik">
+<meta property="og:description" content="TikTok-Videos komplett mit KI bauen – Schritt-für-Schritt-Anleitung als PDF.">
+<meta property="og:image" content="https://ki-tiktok-fabrik.de/img/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23ff2d6f'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='900' text-anchor='middle' fill='white'%3EKI%3C/text%3E%3C/svg%3E">
+<title>Die KI-TikTok-Fabrik – TikTok-Videos mit KI bauen</title>
+<style>
+/* VOICE occasion: Verkaufsseite für ein digitales Produkt, junge TikTok-Zielgruppe
+   IDEA ein TikTok-Feed: Handy-Bildschirme mit echten Videobildern
+   PICTURE drei Handy-Rahmen mit Bildern aus der Serie, das mittlere höher
+   COLOUR Nachtschwarz, Pink #ff2d6f, Gold #ffc83d, Türkis #19d3c5 (wie das PDF)
+   TYPE Inter 900 + Inter
+   LAYOUT Laptop: Titel links, Handys rechts; Handy: Titel, Handys, Knopf */
+:root{color-scheme:dark;--bg:#0d0f17;--bg2:#151826;--ink:#f3f4fa;--mut:#b6bbcc;--pink:#ff2d6f;--gold:#ffc83d;--teal:#19d3c5;--line:#2a2e40}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1140px;margin:0 auto}
+.hero{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem);background:radial-gradient(60% 60% at 90% 10%,rgba(255,45,111,.35),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(25,211,197,.25),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+h1{font-size:clamp(40px,6vw,66px);line-height:1.02;letter-spacing:-.02em;font-weight:900;margin:0 0 18px}
+h1 span{color:var(--gold)}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:900;margin:0 0 20px}
+.sub{font-size:19px;color:var(--mut);margin:0 0 28px;max-width:34em}
+.btn{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:19px;text-decoration:none;padding:17px 30px;border-radius:14px;box-shadow:0 8px 0 #b3134a;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 4px 0 #b3134a}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+.phones{display:flex;gap:14px;justify-content:center;align-items:flex-end}
+.phones img{width:30%;max-width:190px;border-radius:22px;border:6px solid #2a2d3a;box-shadow:0 20px 40px rgba(0,0,0,.5);display:block}
+.phones img:nth-child(2){transform:translateY(-28px);width:34%;max-width:215px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stat{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px}
+.stat b{display:block;font-size:clamp(30px,4.5vw,46px);font-weight:900;line-height:1;color:var(--gold);white-space:nowrap}
+.stat span{color:var(--mut);font-size:15px}
+.proof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.proof img{width:100%;max-height:440px;object-fit:cover;object-position:center 40%;border-radius:18px;display:block}
+.list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.list li{padding-left:34px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:6px;background:var(--teal)}
+.list li::after{content:"";position:absolute;left:6px;top:9px;width:8px;height:5px;border-left:3px solid var(--bg);border-bottom:3px solid var(--bg);transform:rotate(-45deg)}
+.get{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.get img{width:100%;max-width:330px;border-radius:12px;box-shadow:0 20px 40px rgba(0,0,0,.5);display:block;margin:0 auto}
+.items{display:grid;gap:12px}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.item b{font-size:22px;font-weight:900;color:var(--pink);text-align:center}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{margin:0 0 12px;font-size:20px}
+.card ul{margin:0;padding-left:20px}
+.card.no h3{color:var(--pink)}
+.card.yes h3{color:var(--teal)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:800;cursor:pointer;font-size:18px;list-style:none}
+summary::after{content:"+";float:right;color:var(--gold);font-weight:900}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:10px 0 0}
+.final{text-align:center;background:linear-gradient(135deg,rgba(255,45,111,.22),rgba(25,211,197,.16)),var(--bg2)}
+.price{font-size:clamp(48px,8vw,76px);font-weight:900;line-height:1;margin:6px 0 20px;color:var(--gold)}
+footer{overflow-wrap:anywhere;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+footer h3{color:var(--ink);font-size:16px;margin:22px 0 6px}
+footer p{margin:0 0 8px}
+.todo{background:#3a2a05;border:1px dashed var(--gold);color:var(--gold);border-radius:10px;padding:10px 14px}
+@media(max-width:820px){.hero .wrap,.proof,.get,.who{grid-template-columns:minmax(0,1fr)}.list{grid-template-columns:minmax(0,1fr)}.phones{margin-top:20px}}
+@media(max-width:520px){.stats{grid-template-columns:minmax(0,1fr)}.btn{display:block;text-align:center}}
+</style>
+</head>
+<body>
+
+
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Die <span>KI-TikTok-Fabrik</span></h1>
+      <p class="sub">So baust du mit Claude einen TikTok-Account auf. Komplette Videos aus Code, mit Stimme, Effekten und Serien. Ohne Kamera, ohne Schnittprogramm, ohne Vorkenntnisse.</p>
+      <a class="btn" href="https://www.checkout-ds24.com/product/780090">Jetzt für 19 € holen</a>
+      <p class="note">PDF · 21 Seiten · Sofort-Download</p>
+    </div>
+    <div class="phones">
+      <img src="img/hook2.jpg" alt="Videobild: schwarzes Duschwasser">
+      <img src="img/vn.jpg" alt="Videobild: Vorher/Nachher">
+      <img src="img/hook9.jpg" alt="Videobild: Rasur-Nahaufnahme">
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>536.000</b><span>Aufrufe für eine einzige Folge meiner KI-Serie</span></div>
+      <div class="stat"><b>+913</b><span>neue Follower in nur 2 Tagen</span></div>
+      <div class="stat"><b>0 Mal</b><span>gefilmt. Alles mit KI gebaut.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap proof">
+    <img src="img/lupe.jpg" alt="Videobild: Nahaufnahme unter der Lupe">
+    <div>
+      <h2>Du sagst, was passieren soll. Claude baut das Video.</h2>
+      <p>Claude zeichnet die Figuren, setzt die Effekte, holt die Sprecherstimme und liefert dir eine fertige MP4-Datei. Die Figur sieht in jeder Folge gleich aus, und jede Änderung dauert Minuten statt Stunden.</p>
+      <p>In diesem Guide zeige ich dir genau das System, mit dem meine Serie entstanden ist.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2>Was du lernst</h2>
+    <ul class="list">
+      <li>Wie Claude deine Videos komplett aus Code baut</li>
+      <li>Projekt einrichten, Schritt für Schritt, auch am iPhone</li>
+      <li>Das „Gedächtnis“: wie die KI aus jeder Kritik lernt</li>
+      <li>Serien-Konzepte, die Zuschauer zurückholen</li>
+      <li>Eine Hauptfigur, die in jeder Folge gleich aussieht</li>
+      <li>Warum die ersten 0,3 Sekunden alles entscheiden</li>
+      <li>Der Bauplan einer 55-Sekunden-Folge</li>
+      <li>Stimme und Sound, die nicht nach „billig KI“ klingen</li>
+      <li>Zahlen lesen und daraus bessere Videos machen</li>
+      <li>Was du rechtlich beachten musst</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap get">
+    <img src="img/cover.jpg" alt="Deckblatt des PDFs">
+    <div>
+      <h2>Das bekommst du</h2>
+      <div class="items">
+        <div class="item"><b>21</b><span>Seiten PDF mit 14 Kapiteln, einfach erklärt</span></div>
+        <div class="item"><b>20+</b><span>fertige Prompts zum Kopieren und Einfügen</span></div>
+        <div class="item"><b>30</b><span>Tage-Fahrplan vom leeren Account bis zur Serie</span></div>
+        <div class="item"><b>✓</b><span>Checklisten für jede Folge</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2>Ist das was für dich?</h2>
+    <div class="who">
+      <div class="card yes"><h3>Für dich, wenn du …</h3><ul>
+        <li>TikTok-Videos machen willst, ohne vor die Kamera zu gehen</li>
+        <li>keine Ahnung von Programmieren oder Videoschnitt hast</li>
+        <li>jeden Tag posten willst, ohne stundenlang zu schneiden</li>
+        <li>lieber ein System willst als Glück</li></ul></div>
+      <div class="card no"><h3>Nicht für dich, wenn du …</h3><ul>
+        <li>über Nacht reich werden willst</li>
+        <li>keine Lust hast, aus deinen Zahlen zu lernen</li>
+        <li>fremde Videos einfach kopieren willst</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap" style="max-width:820px">
+    <h2>Fragen &amp; Antworten</h2>
+    <details><summary>Brauche ich Programmierkenntnisse?</summary><p>Nein. Du sagst Claude in normalen Sätzen, was passieren soll. Die Anleitung erklärt jeden Schritt.</p></details>
+    <details><summary>Brauche ich einen Computer?</summary><p>Nein. Alles läuft in der Cloud, ein iPhone reicht.</p></details>
+    <details><summary>Welche Kosten kommen dazu?</summary><p>Du brauchst ein bezahltes Claude-Abo und für Stimmen ein ElevenLabs-Abo. Im Guide steht genau, was du brauchst und was optional ist.</p></details>
+    <details><summary>Garantierst du, dass meine Videos viral gehen?</summary><p>Nein, das kann niemand ehrlich versprechen. Du bekommst ein erprobtes System, mit dem du jeden Tag hochwertige Videos machst und aus deinen Zahlen lernst.</p></details>
+    <details><summary>Wie bekomme ich das PDF?</summary><p>Direkt nach dem Kauf als Download und per E-Mail.</p></details>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Starte heute mit deiner KI-Serie</h2>
+    <div class="price">19 €</div>
+    <a class="btn" href="https://www.checkout-ds24.com/product/780090">Jetzt die KI-TikTok-Fabrik holen</a>
+    <p class="note">Sichere Bezahlung über Digistore24 · Sofort-Download</p>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Der Verkauf erfolgt über Digistore24. Keine Verbindung zu TikTok, Anthropic oder ElevenLabs. Ergebnisse sind nicht garantiert.</p>
+    <h3 id="impressum">Impressum</h3>
+    <p>Kai Schweizer<br>Katharinenstraße 10<br>63633 Birstein</p>
+    <p><b>Kontakt</b><br>E-Mail: clips021204@gmail.com</p>
+    <p><b>Verbraucherstreitbeilegung/Universalschlichtungsstelle</b><br>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <p>Quelle: <a href="https://www.e-recht24.de" style="color:var(--mut)">eRecht24</a></p>
+    <h3 id="datenschutz">Datenschutz</h3>
+    <details><summary style="font-size:15px">Datenschutzerklärung lesen</summary>
+    <p><b>1. Verantwortlicher</b><br>Kai Schweizer, Katharinenstraße 10, 63633 Birstein, E-Mail: clips021204@gmail.com</p>
+    <p><b>2. Allgemeines</b><br>Wir verarbeiten personenbezogene Daten nur, soweit das für eine funktionierende Website und unsere Angebote nötig ist. Diese Seite verwendet keine Cookies, keine Analyse- oder Tracking-Werkzeuge, keine Social-Media-Plugins und lädt keine Schriften oder Inhalte von Drittanbietern. Die Verbindung ist per SSL/TLS verschlüsselt.</p>
+    <p><b>3. Hosting und Server-Logfiles</b><br>Diese Website wird über GitHub Pages bereitgestellt (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, ein Tochterunternehmen der Microsoft Corporation). Beim Aufruf werden technisch notwendige Daten verarbeitet, z. B. IP-Adresse, Datum und Uhrzeit des Abrufs, aufgerufene Seite, Browsertyp und Betriebssystem. Dies dient der Auslieferung und Sicherheit der Seite (Art. 6 Abs. 1 lit. f DSGVO; berechtigtes Interesse an einem sicheren und stabilen Betrieb). Dabei können Daten in die USA übermittelt werden. Die Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. auf EU-Standardvertragsklauseln. Näheres: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" style="color:var(--mut)">Datenschutzerklärung von GitHub</a>.</p>
+    <p><b>4. Kauf über Digistore24</b><br>Wenn du auf „Jetzt holen“ tippst, wirst du zum Bestellformular der Digistore24 GmbH, St.-Godehard-Straße 32, 31139 Hildesheim, weitergeleitet. Digistore24 ist als Wiederverkäufer selbst Verantwortlicher für die Bestell- und Zahlungsdaten. Es gilt die Datenschutzerklärung von Digistore24. Wir erhalten von Digistore24 die zur Abwicklung nötigen Daten (z. B. Name, E-Mail-Adresse, gekauftes Produkt), um den Kauf zu erfüllen und gesetzliche Aufbewahrungspflichten einzuhalten (Art. 6 Abs. 1 lit. b und c DSGVO).</p>
+    <p><b>5. Kontakt per E-Mail</b><br>Wenn du uns eine E-Mail schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Die Daten werden gelöscht, sobald sie nicht mehr benötigt werden und keine gesetzlichen Aufbewahrungsfristen entgegenstehen.</p>
+    <p><b>6. Deine Rechte</b><br>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine E-Mail an die oben genannte Adresse genügt. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, z. B. beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit.</p>
+    <p><b>7. Aktualität</b><br>Stand: November 2026. Wir passen diese Erklärung an, wenn sich die Seite oder die Rechtslage ändert.</p>
+    </details>
+  </div>
+</footer>
+
+</body>
+</html>
